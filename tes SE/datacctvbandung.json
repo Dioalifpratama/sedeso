@@ -1,0 +1,34 @@
+{
+    "link": "https://pelindung.bandung.go.id/",
+    "tags": [
+        "cctv",
+        "atcs",
+        "bandung",
+        "transportasi",
+        "lalu lintas"
+    ],
+    "source": "pelindung.bandung.go.id",
+    "title": "CCTV JL LENGKONG KECIL 02",
+    "sub_title": "Data Lokasi dan Stream CCTV ATCS Kota Bandung",
+    "range_data": "2025",
+    "create_date": 1756277742,
+    "update_date": 1756277742,
+    "description": "Metadata untuk CCTV bernama 'CCTV JL LENGKONG KECIL 02' yang terletak di koordinat (-6.923822784030864, 107.61629283428194).",
+    "category": "Transportasi",
+    "sub_category": "Manajemen Lalu Lintas",
+    "path_data": "cctv_bandung/data.json",
+    "paths": [
+        "cctv_bandung/data.json",
+        "cctv_bandung\\metadata\\metadata_0b4f910d-308a-4827-a86e-4524294b938f.json"
+    ],
+    "crawling_time": "1756277742",
+    "region": "bandung",
+    "level": "city",
+    "stage": "crawling data",
+    "schedule_interval": "daily",
+    "crawl_method": "API",
+    "content_type": [
+        "json"
+    ],
+    "size": ""
+}
